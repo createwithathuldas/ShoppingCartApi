@@ -1,0 +1,86 @@
+# ========================
+# .NET / ASP.NET Core
+# ========================
+
+## Build output
+bin/
+obj/
+
+## NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+## Visual Studio / Rider
+.idea/
+*.rsuser
+*.DotSettings.user
+
+## Publish output
+**/publish/
+**/PublishOutput/
+
+## Runtime & build caches
+*.cache
+*.AssemblyInfoInputs.cache
+*.assets.cache
+*.csproj.AssemblyReference.cache
+*.csproj.CoreCompileInputs.cache
+*.csproj.FileListAbsolute.txt
+*.csproj.Up2Date
+*.Up2Date
+staticwebassets.build.json
+
+## XML doc files generated at build time
+*.xml
+
+# ========================
+# Sensitive Configuration
+# ========================
+
+## Never commit secrets or local overrides
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+.env
+.env.*
+
+# ========================
+# Logs & Temp Files
+# ========================
+
+*.log
+logs/
+*.tmp
+*.temp
+TestResults/
+
+# ========================
+# OS Files
+# ========================
+
+## Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+## Linux
+*~
